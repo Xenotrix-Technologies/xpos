@@ -11,7 +11,7 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <Link href="/" className="inline-block">
-              <XposLogo variant="light" showSubtitle />
+              <XposLogo variant="light" size="footer" />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-400">
               Fast, simple mobile POS billing, customer Khata, inventory, and

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #101B35;
+  --color-electric: #3867FF;
+  --color-cyan: #20C9D7;
+  --color-surface: #F7F9FC;
+  --color-card: #FFFFFF;
+  --color-ink: #172033;
+  --color-muted: #697386;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural grid for hero & offline sections */
+.bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 27, 53, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 27, 53, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.bg-navy-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+}

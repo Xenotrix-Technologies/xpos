@@ -185,10 +185,7 @@ export default function HomePage() {
 
   return (
     <div id="top" className="min-h-screen flex flex-col bg-[#F7F9FC]">
-      <Navbar
-        onOpenDownload={() => setModal("download")}
-        onOpenContact={() => setModal("contact")}
-      />
+      <Navbar onOpenDownload={() => setModal("download")} />
 
       <main className="flex-1">
         {/* SECTION 1: HERO */}
@@ -556,13 +553,12 @@ export default function HomePage() {
                   <Download className="h-4 w-4" />
                   <span>Download XPOS</span>
                 </button>
-                <button
-                  type="button"
-                  onClick={() => setModal("contact")}
+                <a
+                  href="https://www.xenotrix.in/contact"
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-[#F7F9FC] px-6 py-3.5 text-sm font-semibold text-[#101B35] transition-colors hover:bg-slate-100"
                 >
                   <span>Contact Us</span>
-                </button>
+                </a>
               </div>
             </Reveal>
           </div>
@@ -570,7 +566,7 @@ export default function HomePage() {
       </main>
 
       {/* SECTION 9: FOOTER */}
-      <Footer onOpenModal={(m) => setModal(m)} />
+      <Footer />
 
       <ActionModal modal={modal} onClose={() => setModal(null)} />
     </div>

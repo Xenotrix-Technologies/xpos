@@ -28,10 +28,7 @@ export function LegalDocumentLayout({
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F7F9FC] text-[#172033]">
-      <Navbar
-        onOpenDownload={() => setModal("download")}
-        onOpenContact={() => setModal("contact")}
-      />
+      <Navbar onOpenDownload={() => setModal("download")} />
 
       <main className="flex-1">
         {/* Document Header */}
@@ -151,7 +148,7 @@ export function LegalDocumentLayout({
         </section>
       </main>
 
-      <Footer onOpenModal={(m) => setModal(m)} />
+      <Footer />
       <ActionModal modal={modal} onClose={() => setModal(null)} />
     </div>
   );

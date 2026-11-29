@@ -2,14 +2,8 @@ import React from "react";
 import Link from "next/link";
 import { Mail, MapPin } from "lucide-react";
 import { XposLogo } from "./XposLogo";
-import type { ModalType } from "./ActionModal";
-import { LEGAL_CONFIG } from "@/lib/legal-config";
 
-interface FooterProps {
-  onOpenModal: (modal: ModalType) => void;
-}
-
-export function Footer({ onOpenModal }: FooterProps) {
+export function Footer() {
   return (
     <footer className="border-t border-slate-200/80 bg-[#101B35] text-slate-300">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
@@ -27,13 +21,12 @@ export function Footer({ onOpenModal }: FooterProps) {
             <div className="mt-5 space-y-2 text-xs text-slate-400">
               <div className="flex items-center gap-2">
                 <Mail className="h-3.5 w-3.5 text-[#20C9D7]" />
-                <button
-                  type="button"
-                  onClick={() => onOpenModal("contact")}
+                <a
+                  href="mailto:support@xenotrix.in"
                   className="hover:text-white"
                 >
-                  {LEGAL_CONFIG.supportEmail}
-                </button>
+                  support@xenotrix.in
+                </a>
               </div>
               <div className="flex items-center gap-2">
                 <MapPin className="h-3.5 w-3.5 text-[#20C9D7]" />

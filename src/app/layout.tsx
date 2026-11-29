@@ -44,12 +44,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: "XPOS – Xeno POS",
+    images: ["/logo.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: "XPOS – Smart POS Billing & Business Management App",
     description:
       "Manage your shop with XPOS – Xeno POS. Create bills, track stock, manage customer Khata, record expenses and monitor business performance, even offline.",
+    images: ["/logo.png"],
   },
 };
 

@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 interface XposLogoProps {
   variant?: "dark" | "light";
@@ -16,35 +17,13 @@ export function XposLogo({
 
   return (
     <div className={`inline-flex items-center gap-2.5 ${className}`}>
-      <svg
-        width="36"
-        height="36"
-        viewBox="0 0 36 36"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-hidden="true"
-        className="shrink-0"
-      >
-        <rect width="36" height="36" rx="10" fill="#101B35" />
-        <rect
-          x="1"
-          y="1"
-          width="34"
-          height="34"
-          rx="9"
-          stroke="rgba(255,255,255,0.12)"
-          strokeWidth="1"
-        />
-        <path
-          d="M11 11L18 18M18 18L25 11M18 18L11 25M18 18L25 25"
-          stroke="#3867FF"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <circle cx="25" cy="11" r="2.5" fill="#20C9D7" />
-        <circle cx="11" cy="25" r="2.2" fill="#FFFFFF" />
-      </svg>
+      <Image
+        src="/logo.png"
+        alt="XPOS logo"
+        width={36}
+        height={36}
+        className="h-9 w-9 shrink-0 rounded-[10px] object-cover ring-1 ring-white/15"
+      />
       <div className="flex flex-col leading-none">
         <span className={`font-display text-lg font-extrabold tracking-tight ${titleColor}`}>
           XPOS
